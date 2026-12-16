@@ -1,17 +1,23 @@
 <h1 align="center">Hi, I'm Dat 👋</h1>
-<p align="center"><strong>Software Engineering Student | Aspiring Java Backend Developer</strong></p>
-<p align="center">Building maintainable web applications, secure APIs and database-driven systems.</p>
+<p align="center"><strong>Software Engineering Student | C++ &amp; Python Developer</strong></p>
+<p align="center">Interested in software development, problem-solving and building reliable applications.</p>
 
 ## About me
 
 - Student at Ho Chi Minh City University of Technology and Education (HCMUTE), Vietnam.
-- Focused on Java, Spring Boot, API development and relational databases.
+- My strongest programming languages are **C++ and Python**.
+- Additional experience with Java, Spring Boot, API development and relational databases.
 - Interested in authentication, application security and layered software architecture.
 - Currently exploring Docker, CI/CD and automated testing.
 
 ## Tech stack
 
-**Languages**
+**Primary languages**
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**Additional languages**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
@@ -44,7 +50,7 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 
-## Featured projects
+## Featured Java & Web Projects
 
 | Project | Technical highlights |
 | --- | --- |
@@ -55,11 +61,12 @@
 | [PetShop Spring MVC](https://github.com/Tender0603/PetShopSpringBoot) | Controller–Service–Repository architecture, JPA, JSP |
 | [Spring Security Examples](https://github.com/Tender0603/spring-security-examples) | Security fundamentals and practice exercises |
 
-These academic and practice projects demonstrate my progression from Java Servlet/JDBC to Spring Boot, API design and application security.
+These academic and practice projects showcase my additional experience in Java web development, API design and application security.
 
 ## Currently learning
 
-- Containerizing Java applications with Docker.
+- Deepening my C++ and Python programming skills.
+- Containerizing applications with Docker.
 - Continuous integration with GitHub Actions.
 - Improving integration testing and secure application design.
 
